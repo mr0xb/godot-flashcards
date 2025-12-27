@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://c5nyvx3hkldgq"]
+
+[ext_resource type="Script" path="res://scenes/autoloads/data_manager.gd" id="1_qw8yd"]
+
+[node name="DataManager" type="Node"]
+script = ExtResource("1_qw8yd")
